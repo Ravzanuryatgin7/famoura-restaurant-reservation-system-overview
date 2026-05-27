@@ -1,8 +1,8 @@
-# Famoura Restaurant Reservation System
+Famoura Restaurant Reservation System
 
 Famoura Restaurant Reservation System is a web-based restaurant reservation project developed as a graduation project. The system allows customers to create accounts, book tables, view their reservations, and enables the business side to manage reservation requests through a dashboard.
 
-## Project Purpose
+Project Purpose
 
 The purpose of this project is to design a digital reservation management system that improves the reservation process between customers and restaurant management.
 
@@ -15,9 +15,9 @@ The project focuses on:
 - Reservation status tracking
 - Data-driven process management
 
-## User Roles
+User Roles
 
-### Customer
+Customer
 
 Customers can:
 
@@ -29,7 +29,7 @@ Customers can:
 - View their reservations
 - Track reservation status
 
-### Business User
+Business User
 
 Business users can:
 
@@ -39,7 +39,7 @@ Business users can:
 - Track customer reservation details
 - Monitor reservation records from a central panel
 
-## Key Features
+Key Features
 
 - Customer registration and login
 - Business login
@@ -52,7 +52,7 @@ Business users can:
 - Basic data validation
 - Customer and business workflow separation
 
-## Technologies Used
+Technologies Used
 
 - HTML
 - CSS
@@ -62,7 +62,7 @@ Business users can:
 - GitHub
 - AWS EC2
 
-## My Role
+My Role
 
 I worked on the project analysis, user flow design, frontend structure, backend connection logic, testing process, and overall system improvements.
 
@@ -76,7 +76,7 @@ My responsibilities included:
 - Organizing project structure
 - Preparing the project for presentation and deployment
 
-## Business Analysis Perspective
+Business Analysis Perspective
 
 This project also includes business analysis and process design elements.
 
@@ -91,11 +91,11 @@ The business analysis side includes:
 - Process improvement
 - Data-driven reservation tracking
 
-## Project Status
+Project Status
 
 The full source code repository is private for security and presentation purposes. Code and demo details can be shared upon request.
 
-## Author
+Author
 
 Ravza Nur Yatgın  
 Management Information Systems Student  
